@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+**/dist/
+**/build/
+
+# Env and secrets
+.env
+**/.env
+.env.local
+.env.*.local
+
+# Runtime/cache
+uploads/
+**/uploads/
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local tooling leftovers
+publish/
+gitdata/
+test.txt
+test.lock
+deltest.txt

@@ -1,0 +1,141 @@
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 14px;
+}
+
+.home-actions .ant-btn {
+    height: 40px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.home-actions-mobile {
+    justify-content: center;
+}
+
+.center {
+    text-align: center;
+}
+
+.folders-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.media-section {
+    margin-bottom: 18px;
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 220px);
+    justify-content: center;
+    gap: 10px;
+    align-items: start;
+}
+
+.media-grid .file {
+    width: 220px;
+    max-width: 220px;
+    margin: 0;
+}
+
+.media-grid .file-mobile {
+    width: 220px;
+    min-width: 220px;
+    max-width: 220px;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .home-actions {
+        position: sticky;
+        top: 58px;
+        z-index: 3;
+        background: rgba(245, 247, 251, 0.95);
+        backdrop-filter: blur(6px);
+        padding: 8px 0;
+        margin: 6px 0 12px;
+    }
+
+    .home-actions .ant-btn {
+        min-width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        padding: 0 12px;
+    }
+
+    .media-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        justify-content: stretch;
+        gap: 6px;
+    }
+
+    .media-grid .file,
+    .media-grid .file-mobile {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .media-grid .file .ant-image img,
+    .media-grid .file-mobile .ant-image img {
+        height: 96px;
+    }
+
+    .folders-row {
+        gap: 8px;
+    }
+}
+
+.pro-modal .ant-modal-content {
+    border-radius: 16px;
+    border: 1px solid #e2e8f2;
+    box-shadow: 0 16px 42px rgb(17 24 39 / 16%);
+    padding: 14px 16px;
+}
+
+.pro-modal .ant-modal-header {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eef2f8;
+    padding-bottom: 8px;
+}
+
+.pro-modal .ant-modal-title {
+    color: #1f2d46;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.pro-modal .ant-modal-body {
+    max-height: 72vh;
+    overflow: auto;
+}
+
+.pro-modal .ant-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+@media (max-width: 768px) {
+    .pro-modal .ant-modal-content {
+        border-radius: 14px;
+        padding: 12px;
+    }
+
+    .pro-modal .ant-modal-title {
+        font-size: 15px;
+    }
+
+    .pro-modal .ant-modal-footer .ant-btn {
+        min-width: 84px;
+        height: 38px;
+        border-radius: 10px;
+    }
+}

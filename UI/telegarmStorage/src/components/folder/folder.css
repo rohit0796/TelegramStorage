@@ -1,0 +1,134 @@
+.folder {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid #dbe2ec;
+    width: 210px;
+    border-radius: 12px;
+    margin: 8px 8px 0 0;
+    cursor: pointer;
+    font-weight: 600;
+    user-select: none;
+    background: #ffffff;
+    box-shadow: 0 4px 14px rgb(17 24 39 / 6%);
+    transition: all 0.2s ease;
+}
+
+.folder:hover {
+    transform: translateY(-1px);
+    border-color: #9bb6e5;
+    box-shadow: 0 8px 20px rgb(17 24 39 / 10%);
+}
+
+.folder p {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    margin: 0;
+    display: inline-block;
+    color: #1e2b42;
+}
+
+.folder span {
+    vertical-align: middle;
+}
+
+.folderIcon {
+    margin-right: 2px;
+    font-size: 24px;
+    color: #365fa6;
+}
+
+.file {
+    display: inline-block;
+    padding: 8px;
+    border: 1px solid #dbe2ec;
+    width: 220px;
+    border-radius: 12px;
+    margin: 8px 8px 0 0;
+    cursor: pointer;
+    font-weight: 500;
+    user-select: none;
+    text-align: center;
+    background: #ffffff;
+    box-shadow: 0 5px 16px rgb(17 24 39 / 7%);
+    transition: all 0.2s ease;
+}
+
+.file:hover {
+    transform: translateY(-1px);
+    border-color: #9bb6e5;
+    box-shadow: 0 10px 24px rgb(17 24 39 / 12%);
+}
+
+.mask {
+    background-color: black;
+}
+
+.file .ant-image,
+.file .ant-image img {
+    width: 100%;
+}
+
+.file .ant-image img {
+    object-fit: cover;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.file p {
+    margin: 6px 2px 2px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    color: #23314b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.fileIcon {
+    margin-right: 10px;
+    font-size: 100px;
+    font-weight: normal;
+    vertical-align: sub;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.imageSkeleton {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 18px 0;
+}
+
+.imageSkeleton div {
+    width: 190px !important;
+    height: 160px !important;
+}
+
+.file-mobile {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding: 4px;
+    margin: 0;
+}
+
+.file-mobile .ant-image img {
+    height: 96px;
+}
+
+.folder-mobile {
+    width: calc(50% - 8px);
+    max-width: 175px;
+    min-width: 145px;
+    margin: 6px 4px 0;
+    padding: 10px;
+}
+
+.imageSkeleton-mobile div {
+    width: 115px !important;
+    height: 90px !important;
+}
